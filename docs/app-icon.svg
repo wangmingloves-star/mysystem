@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="8 8 92 92">
+  <title>我的系统</title>
+  <!-- The mountain and path from the app's Android adaptive launcher icon. -->
+  <rect x="8" y="8" width="92" height="92" rx="25" fill="#194E49"/>
+  <circle cx="65" cy="39" r="8" fill="#FFD48C"/>
+  <path fill="#94C3AA" d="M17 65 40 42 53 53 63 46 90 69Z"/>
+  <path fill="#FFF4D8" d="M18 68 34 55 44 61 54 45 65 56 70 53 90 69V80H18Z"/>
+  <path fill="#194E49" d="M16 67Q35 58 55 63Q72 67 92 60V88H16Z"/>
+  <path fill="#FFD48C" d="M39 82C43 71 72 74 56 64C81 74 54 73 49 82Z"/>
+</svg>
