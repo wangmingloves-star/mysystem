@@ -1,0 +1,706 @@
+[
+  {
+    "category": "micro_awakening",
+    "id": "71e4f7d7-33dc-4edb-ab4b-a0265cca8469",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "声音三层剥离",
+    "description": "停下手头的事闭眼听一分钟，像调音师一样记下离你最远的背景音、中景环境音，以及最近处自己的呼吸声。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "7c50f239-4e0b-4f99-a96e-8a217ce2323d",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "旧物痕迹速写",
+    "description": "挑一件每天都在用却从没细看的物品，仔细端详它的一处磨损或划痕，记下这道痕迹背后的时间故事。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "6f80f863-0e54-4a0f-98af-8b80462b731b",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "追捕三道影子",
+    "description": "沿着熟悉的街道慢走一段，不看手机，专门寻找并拍下三处形状或方向最奇特的影子。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "81d730a4-ab61-4495-b899-edbeb34064f6",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "同一视角的延时帧",
+    "description": "选定一扇窗或一个街角，在今天早、中、晚三个时刻各看一眼，记下光线、温度或人流气场的变化。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a001-5b1e-4c10-9a01-000000000001",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "解除 NPC 平视视角",
+    "description": "抬头仰望天花板、树冠或天空整整 60 秒——这是大多数人一整天都不会看一次的角度，记下你注意到的第一处细节。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a002-5b1e-4c10-9a01-000000000002",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "给无名光斑命名",
+    "description": "找到房间里此刻最顺眼的一块光影、窗外的一朵云或墙面纹理，拍下来，像发现新岛屿一样给它起个正式名字。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a003-5b1e-4c10-9a01-000000000003",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "非惯用手接管实验",
+    "description": "接下来 5 分钟用你的非惯用手喝水、开门或在本子上写三个字，体会大脑脱离“自动驾驶”时的清醒顿挫感。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a004-5b1e-4c10-9a01-000000000004",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "单色雷达锁定",
+    "description": "任选一种今天还没留意过的颜色（比如琥珀黄或松针绿），环顾四周找出 5 样带有这种颜色的大小物件。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a005-5b1e-4c10-9a01-000000000005",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "风向与气味侦测",
+    "description": "走到室外站定半分钟，分辨风是从哪一侧吹来的，试着用三个不带“好闻/难闻”的具象词形容此刻空气的味道。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a006-5b1e-4c10-9a01-000000000006",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "三分钟彻底留白",
+    "description": "把手机扣在桌面，不放音乐也不想待办，纯粹发呆 3 分钟，结束后记下脑海里自然浮现的第一个词。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a007-5b1e-4c10-9a01-000000000007",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "盲触辨物挑战",
+    "description": "闭上眼睛摸索手边三样不同材质的东西（纸张、金属、织物或桌面），只靠指尖触感对比它们的温度和粗糙度。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a008-5b1e-4c10-9a01-000000000008",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "云层造型师",
+    "description": "抬头看天上的云或远处的建筑天际线，找出一块最像某种动物或器物的轮廓，拍下来留作今日奇观。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a009-5b1e-4c10-9a01-000000000009",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "慢速品鉴一杯饮品",
+    "description": "泡一杯茶、咖啡或倒杯温水，前 10 分钟不刷任何屏幕，只观察热气、色泽和第一口咽下时身体的微热感。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a010-5b1e-4c10-9a01-000000000010",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "电影开场长镜头",
+    "description": "假设你是一部独立电影的主角，接下来 20 分钟用“摄影机视角”观察自己走路、坐下和周围行人的调度，写一句旁白。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a011-5b1e-4c10-9a01-000000000011",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "收集三种树叶纹理",
+    "description": "在楼下或路边找三种叶脉、边缘完全不同的植物（不必摘下，近距离拍微距即可），对比它们各自的生长姿态。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a012-5b1e-4c10-9a01-000000000012",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "单曲沉浸拆解",
+    "description": "戴上耳机完整听一首 4 分钟以上的纯音乐或老歌，第一遍只听鼓点和贝斯，第二遍只听主旋律，记下听到的新细节。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a013-5b1e-4c10-9a01-000000000013",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "减速半拍行走",
+    "description": "找一段不需要赶时间的路，故意把步速放慢到平时的 70%，观察当你不急着赶路时，视线里多出了哪些招牌和表情。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a014-5b1e-4c10-9a01-000000000014",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "灯光氛围重塑",
+    "description": "关掉刺眼的顶灯，只留一盏台灯、屏幕微光或自然天光待 20 分钟，感受光线明暗对思绪清晰度的改变。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a015-5b1e-4c10-9a01-000000000015",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "半日离线静音舱",
+    "description": "挑一个半天关掉所有社交软件弹窗与短视频信息流，只保留电话和本系统记事，体验注意力完全归自己的清爽感。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a016-5b1e-4c10-9a01-000000000016",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "水岸或高处远眺",
+    "description": "去附近能看到水面、开阔草坪或城市远景的地方坐半小时，让视线对焦在 500 米以外，给紧绷的大脑做一次深呼吸。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a017-5b1e-4c10-9a01-000000000017",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "情绪电量整点快照",
+    "description": "在接下来的半天里，每隔两小时用一句话记下此刻的精力值（1~10 分）和正在做的事，找出最滋养你的时段。"
+  },
+  {
+    "category": "micro_awakening",
+    "id": "1101a018-5b1e-4c10-9a01-000000000018",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "手作一餐的温度",
+    "description": "哪怕只是煮一碗加料的面或切一盘水果，从洗切、听锅里声音到摆盘全程专注参与，拍下这份亲手犒劳自己的作品。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "ea63fe2b-1f94-4d23-b0a9-5dad9ca6bec8",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "破译一块街牌",
+    "description": "在路边找到一块平时匆匆略过的标牌、告示或建筑铭牌，认真读完，记下它存在是为了回答什么问题。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "e4a75de5-fa8c-41c4-9e39-fefba3b85786",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "第 42 页奇遇",
+    "description": "从书架、图书馆或电子书库抽一本平时绝不会点开的书，直接翻到第 42 页读完，抄下一句最有意思的话或新概念。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "795f77e4-4e36-4a2a-80aa-f65c4091c68d",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "追踪地名身世",
+    "description": "选你每天经过的一条路名、桥名或小区名，查一查它几十年前是什么地方、名字怎么来的，记下一条冷知识。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "b6dddd11-f2d8-409d-bac4-57b2a96d2a78",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "无导航迷雾拓荒",
+    "description": "去走一条从未踏足过的步道或街区，途中不看地图导航，回来后凭记忆写下或画出三个令你印象深刻的路标。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b001-5b1e-4c10-9a02-000000000001",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "地图飞镖云游",
+    "description": "打开地图闭眼随便滑一下放大到街景或卫星图，看看你手指落在了地球哪个角落，查查那里的天气和代表食物。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b002-5b1e-4c10-9a02-000000000002",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "陌生领域词条漫游",
+    "description": "去百科随机点开一个你完全不懂的名词（天文、古建筑、航海或植物学），用 5 分钟搞懂它的基本意思并用一句话记下。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b003-5b1e-4c10-9a02-000000000003",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "换一扇门或楼梯出入",
+    "description": "离开或进入教学楼、写字楼、小区时，故意走平时不走的那扇侧门或另一侧楼梯，看看视角有什么不同。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b004-5b1e-4c10-9a02-000000000004",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "微观角落猎人",
+    "description": "在墙根、树皮缝或台阶边缘找一株顽强长出来的小野草或苔藓，蹲下来用平视它的超低角度拍一张大片。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b005-5b1e-4c10-9a02-000000000005",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "异国电台五分钟",
+    "description": "随便搜一首你从未听过的语种或流派的音乐（比如冰岛民谣、波萨诺瓦或非洲鼓），听完记下它带给你的画面联想。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b006-5b1e-4c10-9a02-000000000006",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "故意拐进陌生岔路",
+    "description": "在去吃饭或回家的必经之路上，安全前提下故意提前一个路口拐弯绕行，发现一家以前从未注意过的小店。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b007-5b1e-4c10-9a02-000000000007",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "便利店盲盒测评",
+    "description": "走进便利店或超市，手伸向惯常饮品时立刻缩回，挑一款包装最陌生但从未喝过的饮料或小零食，给自己写份毒舌或惊喜测评。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b008-5b1e-4c10-9a02-000000000008",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "城市时间考古",
+    "description": "在附近散步半小时，专门寻找“周围最老的一样东西”（老邮筒、褪色手写招牌、古树或旧砖墙），拍下它的沧桑质感。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b009-5b1e-4c10-9a02-000000000009",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "黄昏追光行动",
+    "description": "趁傍晚日落前出门走 20 分钟，没有任何目的地，哪个方向的天空或街景光线最好看就往哪边走，直到路灯亮起。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b010-5b1e-4c10-9a02-000000000010",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "食堂/外卖新大陆",
+    "description": "下一顿饭坚决不点你过去一个月吃过的固定老三样，换一个没试过的窗口或菜系，打破味觉的循环脚本。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b011-5b1e-4c10-9a02-000000000011",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "虚拟博物馆夜游",
+    "description": "打开任意一座世界博物馆的线上数字藏品页，凭直觉逛 20 分钟，挑一件最想搬回家的展品，记下它的名字和年代。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b012-5b1e-4c10-9a02-000000000012",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "十万个为什么深潜",
+    "description": "挑一个生活中习以为常却说不清原理的现象（比如为什么天空日落会变紫、地铁怎么掉头），花 20 分钟彻底查明白。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b013-5b1e-4c10-9a02-000000000013",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "解锁一个陌生工具技巧",
+    "description": "在你每天用的电脑或手机软件里，专门学 1 个以前从没用过的快捷键或隐藏功能，当场试用三次。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b014-5b1e-4c10-9a02-000000000014",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "公交/地铁随机站盲盒",
+    "description": "坐上一趟熟悉的公交或地铁，在平时从没下过车的一站出站，在方圆 500 米内逛一圈喝杯东西再回来。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b015-5b1e-4c10-9a02-000000000015",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "菜市场/市集人间烟火考察",
+    "description": "去附近的菜市场、花鸟市场或旧货市集逛一圈，找出三种你叫不出名字的食材、植物或老物件，买一点带回来。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b016-5b1e-4c10-9a02-000000000016",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "独立小馆孤勇探店",
+    "description": "一个人去吃一家没有连锁招牌、藏在街角的小馆子，坐下来不看短视频，安静吃完并记下店里的装饰细节。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b017-5b1e-4c10-9a02-000000000017",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "零压力展馆/书店漫游",
+    "description": "去一座免费美术馆、城市规划馆或独立书店待两小时，不带着“必须学到什么”的任务感，只拍下三件击中你的作品。"
+  },
+  {
+    "category": "world_exploration",
+    "id": "2202b018-5b1e-4c10-9a02-000000000018",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "异地旅人视角重游本城",
+    "description": "假装你是今天刚来这座城市第一天的外地游客，挑一个本地人总说“有啥好看”的景点或老街，带着好奇心认真逛一次。"
+  },
+  {
+    "category": "real_connection",
+    "id": "a68f793a-fb30-42a5-9f1b-2173a90abd0b",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "说清一件具体的感谢",
+    "description": "给今天帮到你或曾照顾过你的人发一句具体感谢，不说笼统客套话，明确提到对方做的哪件小事让你觉得很暖。"
+  },
+  {
+    "category": "real_connection",
+    "id": "48bda47e-91ee-4e36-99b5-52741138a9af",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "采集一段旧物往事",
+    "description": "问家人或长辈家里某件老物件、老照片的来历，安静听完不打断，征得同意后把最打动你的一句原话记下来。"
+  },
+  {
+    "category": "real_connection",
+    "id": "2aa02e88-cf91-4fc5-a3e2-c3a0644a16c8",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "把路线交给同伴的散步",
+    "description": "约一位朋友或室友散步 20 分钟，全程把选路权交给对方，聊聊对方为什么喜欢走这条路。"
+  },
+  {
+    "category": "real_connection",
+    "id": "35be8479-54e9-4f2d-b135-b5362657cc1b",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "交换一项拿手小技能",
+    "description": "和朋友各亮出一项自己的看家小本领（哪怕是折纸、调饮品、修图技巧或做道菜），轮流教会对方并试做一次。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c001-5b1e-4c10-9a03-000000000001",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "不带事由的想念问候",
+    "description": "翻开通讯录找一位“好久没聊、但看到名字会微笑”的老朋友，发一句“刚才看到……突然想起你，最近过得怎么样？”。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c002-5b1e-4c10-9a03-000000000002",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "给服务者一句真诚祝愿",
+    "description": "取快递、买饭或结账时，看着对方的眼睛清晰说一句“辛苦啦，祝你今天顺顺利利”，观察对方表情瞬间点亮的微光。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c003-5b1e-4c10-9a03-000000000003",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "给三个月后的自己留信",
+    "description": "写一段话或录 60 秒语音只留给三个月后的自己：说说你现在最困惑的事和最期待的事，存进系统作为时光胶囊。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c004-5b1e-4c10-9a03-000000000004",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "精准夸奖一个细节",
+    "description": "发现身边某个人今天的一个闪光点（穿搭配色、做事利落、字写得好看或某个好点子），当面或发消息具体夸出来。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c005-5b1e-4c10-9a03-000000000005",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "分享此刻的一首歌",
+    "description": "挑一首你最近很喜欢的歌，直接发给一个你觉得也会懂这首歌旋律的朋友，附上一句你最喜欢哪一段。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c006-5b1e-4c10-9a03-000000000006",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "认真回复一条被搁置的消息",
+    "description": "找出聊天列表里那条“当时忙没回、后来不好意思回”的朋友消息，诚恳说明并认真接上话头，卸下心头小包袱。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c007-5b1e-4c10-9a03-000000000007",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "向创作者投递鼓励",
+    "description": "给你真正受益过的一篇文章、开源项目、小店或视频写一条走心的具体好评，成为别人今天收到的一束光。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c008-5b1e-4c10-9a03-000000000008",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "借一个私人宝藏推荐",
+    "description": "问一位品味不错的朋友：“你最近最惊喜的一本书、一部片或一家小店是什么？”，今天亲自去体验它并反馈感受。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c009-5b1e-4c10-9a03-000000000009",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "十五分钟无手机纯聊天",
+    "description": "和家人、室友或朋友通个电话或坐下来聊 15 分钟，把手机扣在一边，只专注听对方讲最近生活里的一件趣事或烦心事。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c010-5b1e-4c10-9a03-000000000010",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "手写一张实体便签",
+    "description": "拿出一张真纸和笔，给身边的人（或者贴在自己书桌前）亲手写一张带温度的短便签或小涂鸦。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c011-5b1e-4c10-9a03-000000000011",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "小店老板闲聊两句",
+    "description": "在买咖啡、水果或逛小店不忙的间隙，随口请教老板一句行家问题（比如哪种豆子更香、怎么挑水果），听听行内经验。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c012-5b1e-4c10-9a03-000000000012",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "主动请教一个真问题",
+    "description": "别自己一个人闷头死磕，找一位在某方面比你有经验的前辈或同伴，把你的问题整理成清晰的三句话向对方请教。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c013-5b1e-4c10-9a03-000000000013",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "顺手帮一个微小的忙",
+    "description": "今天出门留意一次顺手之劳的机会：帮后面的人扶一下门、捡起路边挡道的东西或指一次路，做个热心的主角。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c014-5b1e-4c10-9a03-000000000014",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "翻看一年前的老照片",
+    "description": "翻到手机相册里恰好一年前这周拍的照片，挑一张发给照片里出现过的人（或存进今日手记），看看一年间你走了多远。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c015-5b1e-4c10-9a03-000000000015",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "正式发起一场饭局约定",
+    "description": "别再停留在“下次有空聚聚”的客套话里，主动敲定具体日期和地点，约一位想见的朋友好好吃顿饭（顺手记进系统提醒！）。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c016-5b1e-4c10-9a03-000000000016",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "为在乎的人做一份小礼物",
+    "description": "不用贵重，亲手烤一盘点心、洗印几张合照或整理一份对方正好用得上的资料清单，给在乎的人制造一次小惊喜。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c017-5b1e-4c10-9a03-000000000017",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "并肩自习或创作半天",
+    "description": "约一位同样有目标要推进的朋友去图书馆或安静咖啡馆，各自专注做事两小时再一起去吃顿好的，享受同频陪伴。"
+  },
+  {
+    "category": "real_connection",
+    "id": "3303c018-5b1e-4c10-9a03-000000000018",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "写一封不急着寄出的长信",
+    "description": "找一个安静时段，给对你人生影响很大的一位故人或未来的伴侣/挚友写一段真诚长文，梳理你内心真正在意的关系准则。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "6132fad9-97bd-4575-b718-9b6a9bf9943e",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "一掌净土主权",
+    "description": "只整理书桌或床头一掌宽的区域，果断移走杂物，把它清空留给你今天真正想推进的那件事。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "2d1a670f-a3a1-4e83-b13b-5cc0c4874762",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "五分钟悬案立决",
+    "description": "从两件一直犹豫搁置的小选项里当场拍板定一个，写下你的选择理由和今天就能迈出的第一步，不再内耗。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "a3d06ef8-c0fd-4de0-a3e7-5bcacbf132ca",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "先造一个丑陋粗样",
+    "description": "放下完美主义包袱，拿纸笔或手边工具，在 30 分钟内把脑海里拖了很久的想法先做成一个看得见的粗糙第一版。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "7612c8b3-dbbe-458d-aeaf-98af266e5290",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "半日闭环小作品",
+    "description": "挑一件半天内能收尾的个人小作品（一篇短文、一个小脚本、一页手帐或房间改造），先写最低完成标准，做完立刻存档庆祝。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d001-5b1e-4c10-9a04-000000000001",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "干脆利落斩断三处噪音",
+    "description": "打开手机或电脑，立刻退订/免打扰 3 个只会制造焦虑却从不给你带来价值的公众号、群聊或通知推送。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d002-5b1e-4c10-9a04-000000000002",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "请走三件过期旧物",
+    "description": "环顾房间找出 3 件早就损坏、过期或一年没碰过且不再喜欢的杂物，果断扔进垃圾桶或回收箱，为生活腾出呼吸感。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d003-5b1e-4c10-9a04-000000000003",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "主角登场专属 BGM",
+    "description": "挑一首最有电影主角出场气势的音乐戴上耳机，挺直脊背抬头走完接下来这五分钟，把烦恼当成背景板。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d004-5b1e-4c10-9a04-000000000004",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "写下今日“不做什么”清单",
+    "description": "比起塞满待办，主角更懂得拒绝消耗：写下今天你明确决定“不去管、不去内耗”的两件琐事，给自己松绑。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d005-5b1e-4c10-9a04-000000000005",
+    "duration_tag": "5m",
+    "scene_tag": "indoor",
+    "title": "桌面与相册极速瘦身",
+    "description": "花 5 分钟一口气删掉手机相册里 20 张无用的模糊截图，或者把电脑桌面杂乱的临时文件归入一个归档夹。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d006-5b1e-4c10-9a04-000000000006",
+    "duration_tag": "5m",
+    "scene_tag": "any",
+    "title": "温和而坚定地说一次“不”",
+    "description": "遇到今天不想迎合的话题、不合理的顺带请求或拖延借口时，练习用平静、不找长篇借口的语气直接表达你的真实意愿。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d007-5b1e-4c10-9a04-000000000007",
+    "duration_tag": "5m",
+    "scene_tag": "outdoor",
+    "title": "阳光下站立充电三分钟",
+    "description": "走到户外有自然光或开阔空气的地方，双脚站稳舒展肩膀深呼吸十次，告诉自己“接下来的节奏由我掌控”。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d008-5b1e-4c10-9a04-000000000008",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "30 分钟免责任性特权",
+    "description": "正式批给自己半小时“绝对自由时间”：不准学习、不准有负罪感、也不准被动刷短视频消磨，只做一件你真心想玩的事。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d009-5b1e-4c10-9a04-000000000009",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "直面那只最讨厌的青蛙",
+    "description": "找出你拖了好几天、一想起来就烦但其实半小时能搞定的琐事（报销、填表、回邮件、洗衣服），开计时器一鼓作气干掉它！"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d010-5b1e-4c10-9a04-000000000010",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "主线工作台仪式升级",
+    "description": "花 20 分钟重新布置你的学习/工作桌面：擦净屏幕、理顺线材、接满水杯，打造一个让你一坐下就想进入状态的驾驶舱。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d011-5b1e-4c10-9a04-000000000011",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "书写三年后的理想寻常日",
+    "description": "不用宏大口号，具体写下三年后你理想中一个普通周三：几点醒、窗外什么样、白天在钻研什么、晚上和谁吃什么。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d012-5b1e-4c10-9a04-000000000012",
+    "duration_tag": "30m",
+    "scene_tag": "any",
+    "title": "建立一条个人新铁律",
+    "description": "针对最近反复让你掉坑的一个小习惯，设计一条“如果……那么我就……”的极简应对规则，写进随手记置顶验证一周。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d013-5b1e-4c10-9a04-000000000013",
+    "duration_tag": "30m",
+    "scene_tag": "outdoor",
+    "title": "独自赴一场自在快步",
+    "description": "不等人陪，自己换上舒服的鞋子出门快走或慢跑 25 分钟，感受心跳加速、身体发热后大脑重新通电的掌控力。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d014-5b1e-4c10-9a04-000000000014",
+    "duration_tag": "30m",
+    "scene_tag": "indoor",
+    "title": "近期高光证据盘点",
+    "description": "不管多小，一口气列出过去一个月里你做成、挺过来或比以前进步的 5 件事，用白纸黑字的事实击碎自我怀疑。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d015-5b1e-4c10-9a04-000000000015",
+    "duration_tag": "half_day",
+    "scene_tag": "any",
+    "title": "百分之百自定日程日",
+    "description": "在接下来这半天里，不按别人的期待排期：吃什么、去哪待着、先做什么后做什么，每一个节点都由你自己现场拍板。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d016-5b1e-4c10-9a04-000000000016",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "房间角落彻底焕新",
+    "description": "选定衣柜一格、书架一层或抽屉，把里面的东西全部拿出来重新筛选归位，丢弃冗余，亲手重建秩序感。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d017-5b1e-4c10-9a04-000000000017",
+    "duration_tag": "half_day",
+    "scene_tag": "outdoor",
+    "title": "一个人去完成一件久违心愿",
+    "description": "去看一场想看的电影、逛一次植物园或去吃那家收藏很久的店——不必等凑齐别人的时间，你自己就是最重要的同行者。"
+  },
+  {
+    "category": "protagonist_choice",
+    "id": "4404d018-5b1e-4c10-9a04-000000000018",
+    "duration_tag": "half_day",
+    "scene_tag": "indoor",
+    "title": "月度人生主线校准会",
+    "description": "给自己开一场只有你一个人的“主角战略会”：审视当前投入时间最多的事是否在带你去想去的地方，砍掉一项伪目标。"
+  }
+]

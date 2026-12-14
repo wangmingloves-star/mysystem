@@ -1,0 +1,118 @@
+package com.example.mysystem
+
+import androidx.compose.ui.graphics.Color
+import java.time.LocalDate
+
+internal fun rgb(value: Int) = Color(value or 0xff000000.toInt())
+
+internal class JournalColors(
+    val paper: Color, val surface: Color, val surfaceWarm: Color,
+    val pine: Color, val pineDeep: Color, val pineSoft: Color,
+    val amber: Color, val amberSoft: Color, val coral: Color, val coralSoft: Color,
+    val ink: Color, val muted: Color, val line: Color, val onAccent: Color
+)
+
+private fun light(
+    paper: Int, surface: Int, inset: Int, primary: Int, deep: Int, tint: Int,
+    accent: Int, soft: Int, ink: Int, muted: Int, line: Int
+) = JournalColors(rgb(paper), rgb(surface), rgb(inset), rgb(primary), rgb(deep), rgb(tint),
+    rgb(accent), rgb(soft), rgb(0xa94632), rgb(0xfdf0ec), rgb(ink), rgb(muted), rgb(line), Color.White)
+
+private fun night(
+    paper: Int, surface: Int, inset: Int, primary: Int, deep: Int, tint: Int,
+    accent: Int, soft: Int, ink: Int, muted: Int, line: Int
+) = JournalColors(rgb(paper), rgb(surface), rgb(inset), rgb(primary), rgb(deep), rgb(tint),
+    rgb(accent), rgb(soft), rgb(0xffad99), rgb(0x492e29), rgb(ink), rgb(muted), rgb(line), rgb(0x132522))
+
+internal enum class SceneGroup(val title: String) { Nature("自然"), Art("艺术"), Fantasy("幻想") }
+
+internal enum class Scenery(val id: String, val title: String, val day: JournalColors, val night: JournalColors,
+    val group: SceneGroup = SceneGroup.Nature) {
+    Mountains("mountains", "松山晨雾",
+        light(0xf6f4ec,0xfffef9,0xf2f1e8, 0x1d6054,0x15473e,0xe1efe7, 0x955516,0xfcefd5, 0x203736,0x586d69,0xe1e5da),
+        night(0x101b1d,0x1c292c,0x243438, 0x95d7c3,0xc7f7df,0x23443d, 0xffca7c,0x443728, 0xe5efea,0xadc2bf,0x344748)),
+    Ocean("ocean", "远洋来信",
+        light(0xeff6fc,0xfcfeff,0xeff4fa, 0x175d99,0x123e69,0xdbeeff, 0x9e481f,0xffebd9, 0x142f4b,0x4e657c,0xd9e6f0),
+        night(0x0b1729,0x14253b,0x1c304a, 0x88cbff,0xd0ecff,0x193c5e, 0xffbd91,0x4b3024, 0xe3efff,0xabc4de,0x2a435f)),
+    Lake("lake", "暮色静湖",
+        light(0xf4f2fb,0xfffdff,0xf1eff9, 0x5b519d,0x413572,0xe8e4fc, 0x8d415e,0xfbe4ee, 0x30294b,0x655f78,0xe5dff1),
+        night(0x161425,0x252237,0x302c46, 0xc3b8ff,0xe6e0ff,0x3b345f, 0xffb3cf,0x4e2b43, 0xefeaff,0xc2bbda,0x413b5c)),
+    Forest("forest", "森间微光",
+        light(0xf4f6eb,0xfefff8,0xeff2e4, 0x40632c,0x2d4821,0xe4efd2, 0x87530f,0xffefc9, 0x23391f,0x58694d,0xdfe6d1),
+        night(0x101c15,0x1c2a21,0x27392a, 0xb2db89,0xe3f8c5,0x304831, 0xffd27a,0x443620, 0xeef4df,0xb9caac,0x354b37)),
+    Desert("desert", "大漠流金",
+        light(0xfbf3e7,0xfffcf6,0xf7eddf, 0x974120,0x6b2b18,0xfbe2ce, 0x715410,0xfaedc3, 0x452d25,0x755c50,0xeddcca),
+        night(0x251914,0x34241e,0x422f25, 0xffae82,0xffdfc6,0x5a3223, 0xffda86,0x4d391c, 0xffede0,0xd9bcab,0x553d2d)),
+    Beach("beach", "椰风浅滩",
+        light(0xedf8f7,0xfbfffe,0xeaf5f3, 0x006c72,0x06454c,0xd3f2ef, 0xa33e38,0xffe5df, 0x143a40,0x4c686d,0xd2e9e6),
+        night(0x081d24,0x112e36,0x193a40, 0x75e2dc,0xbaf7f1,0x17494b, 0xffafa2,0x4f3031, 0xe1f8f7,0xa9cbcd,0x285059)),
+    Blossom("blossom", "花间春日",
+        light(0xfdf3f4,0xfffcfb,0xf9ecef, 0x9b4162,0x6d2947,0xfbe1eb, 0x51652e,0xe9f0d7, 0x462936,0x745966,0xefdde3),
+        night(0x24151f,0x34232f,0x432c3b, 0xffa9c7,0xffdaea,0x562e45, 0xc4de97,0x334329, 0xffedf5,0xd7b8c9,0x52394b)),
+    Aurora("aurora", "极夜星河",
+        light(0xeff2fb,0xfcfdff,0xecf0fb, 0x414f9b,0x28376f,0xdfe6ff, 0x00665b,0xd5f3ea, 0x202946,0x55627e,0xd9e0f3),
+        night(0x0e1125,0x1b203a,0x242c4a, 0xa4b6ff,0xe0e6ff,0x303c6a, 0x72e7d0,0x183f41, 0xeaf0ff,0xb5c1e5,0x353e63)),
+    Starry("starry", "梵高星夜",
+        light(0xf3f3e9,0xfffef6,0xeeefe4, 0x234d88,0x153366,0xdce9f6, 0x805000,0xffe79a, 0x172f4b,0x526377,0xe0e2cf),
+        night(0x0c1930,0x162b4a,0x1e3757, 0xffd364,0xffedaf,0x493b22, 0x8bd1fe,0x163f60, 0xfff5d9,0xb7c9db,0x344b68), SceneGroup.Art),
+    Space("space", "宇宙漫游",
+        light(0xf4f0fd,0xfefbff,0xefeafb, 0x6438ac,0x442373,0xeadffd, 0x275b9d,0xe0efff, 0x281a45,0x65587b,0xe5dbf3),
+        night(0x100d22,0x201b38,0x2c2547, 0xccabff,0xeee1ff,0x412e64, 0x7dd4ff,0x193958, 0xf5efff,0xc4b7e2,0x3a3257), SceneGroup.Fantasy),
+    Cyber("cyber", "赛博 2077",
+        light(0xf7f8e9,0xfffff9,0xeff1e2, 0x172036,0x091226,0xf5f649, 0x006475,0xc4f8f8, 0x0a1326,0x4b5668,0xdde2d8),
+        night(0x090d17,0x131b2b,0x1b263a, 0xf9fa42,0xfcff92,0x383b15, 0x42effc,0x103845, 0xedfaff,0xa4c1d2,0x26394f), SceneGroup.Fantasy),
+    Dragon("dragon", "奶龙假日",
+        light(0xfff7df,0xfffef6,0xfbf0d6, 0x714200,0x542c08,0xffe36c, 0x713ba0,0xf0e4ff, 0x452d1a,0x765d46,0xf2e2bb),
+        night(0x251e19,0x362c21,0x473929, 0xffdc59,0xfff3ae,0x51401b, 0xdab5ff,0x443052, 0xfff8df,0xddc8a7,0x57462e), SceneGroup.Fantasy),
+    Laugh("laugh", "奶娃捧腹",
+        light(0xfff7ec,0xfffef9,0xf9f0e4, 0x14635a,0x103e39,0xd8f1e7, 0x934309,0xffe6be, 0x2e332d,0x5d675c,0xe8e3d2),
+        night(0x0c1930,0x172840,0x213651, 0xffbb54,0xffebbc,0x48351c, 0x79dfd3,0x183f45, 0xf5f7ff,0xb9c9dd,0x314665), SceneGroup.Fantasy),
+    Ink("ink", "水墨江南",
+        light(0xf4f3ee,0xfffefa,0xeeede8, 0x343f41,0x22292b,0xe2e7e4, 0x9a3629,0xfbe4da, 0x252928,0x60645f,0xdedfd8),
+        night(0x15191a,0x242a2b,0x303637, 0xc7d7d7,0xeff6f3,0x394446, 0xffa696,0x4c2926, 0xf0f1ed,0xbfc7c2,0x424b4a), SceneGroup.Art),
+    Abstract("abstract", "几何奏鸣",
+        light(0xfff4e4,0xfffcf6,0xf9ecde, 0x2747ac,0x152d7d,0xe0e6ff, 0xae3814,0xffe3cf, 0x202642,0x605c68,0xecdcca),
+        night(0x161627,0x26253a,0x34334b, 0xff906b,0xffddc6,0x522d2b, 0xffdb67,0x46371b, 0xfff3eb,0xcac0cb,0x47415c), SceneGroup.Art),
+    Balloon("balloon", "云上旅行",
+        light(0xfff3ee,0xfffffc,0xf9eee8, 0xac4231,0x7b2e21,0xffdfd4, 0x315c91,0xe4efff, 0x482f33,0x745c5d,0xf0ddd7),
+        night(0x231b2d,0x36273c,0x44324a, 0xffae92,0xffe5db,0x56333a, 0x9ccfff,0x2d395b, 0xfff0ea,0xdabfca,0x543f56), SceneGroup.Fantasy),
+    Koi("koi", "锦鲤戏莲",
+        light(0xf9f3ec,0xfffcf7,0xf5eee3, 0xa52d26,0x74231d,0xffdfd6, 0x126454,0xdceee5, 0x422925,0x745d53,0xebddd4),
+        night(0x1f1717,0x302323,0x40312f, 0xff9780,0xffd9c5,0x522e2a, 0x90dbb6,0x223f38, 0xfff2e6,0xdbc4b9,0x513d38), SceneGroup.Art);
+
+    fun colors(dark: Boolean) = if (dark) night else day
+}
+
+internal enum class LightMode(val id: String, val title: String) {
+    System("system","跟随系统"), Light("light","浅色"), Dark("dark","深色");
+
+    fun isDark(systemDark: Boolean) = this == Dark || (this == System && systemDark)
+}
+
+internal data class Appearance(
+    val scene: Scenery = Scenery.Mountains,
+    val mode: LightMode = LightMode.System,
+    val firstDay: Long? = null
+) {
+    fun on(day: LocalDate): Scenery {
+        val anchor = firstDay ?: return scene
+        val scenes = Scenery.entries
+        val index = scene.ordinal + (day.toEpochDay() - anchor) % scenes.size
+        return scenes[(index.toInt() + scenes.size) % scenes.size]
+    }
+
+    fun startingOn(day: LocalDate) = if (firstDay == null) this else copy(firstDay = day.toEpochDay())
+
+    fun encode() = "${scene.id}|${mode.id}|${firstDay ?: ""}"
+
+    companion object {
+        const val KEY = "journalAppearance"
+        fun decode(value: String): Appearance {
+            val fields = value.split('|')
+            val scene = Scenery.entries.firstOrNull { it.id == fields.first() } ?: return Appearance()
+            val mode = LightMode.entries.firstOrNull { it.id == fields.getOrNull(1) } ?: LightMode.System
+            val start = fields.getOrNull(2)?.toLongOrNull()?.takeIf { it in LocalDate.MIN.toEpochDay()..LocalDate.MAX.toEpochDay() }
+            return Appearance(scene, mode, start)
+        }
+    }
+}

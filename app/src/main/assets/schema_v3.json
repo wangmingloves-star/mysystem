@@ -1,0 +1,12 @@
+[
+  "CREATE TABLE trail_plans(plan_id TEXT PRIMARY KEY NOT NULL REFERENCES study_plans(id),\n weekdays INTEGER NOT NULL DEFAULT 127 CHECK(weekdays BETWEEN 1 AND 127), gentle INTEGER NOT NULL DEFAULT 0 CHECK(gentle IN (0,1)),\n rest_day TEXT, snooze_ms INTEGER, budget INTEGER NOT NULL DEFAULT 1 CHECK(budget>0))",
+  "CREATE TABLE trail_stages(id TEXT PRIMARY KEY NOT NULL, plan_id TEXT NOT NULL REFERENCES study_plans(id), name TEXT NOT NULL)",
+  "CREATE TABLE trail_tasks(id TEXT PRIMARY KEY NOT NULL, stage_id TEXT NOT NULL REFERENCES trail_stages(id),\n day TEXT NOT NULL CHECK(date(day) IS NOT NULL AND date(day)=day), title TEXT NOT NULL CHECK(length(trim(title))>0),\n minutes INTEGER NOT NULL CHECK(minutes>0), done INTEGER NOT NULL DEFAULT 0 CHECK(done IN (0,1)))",
+  "CREATE INDEX trail_schedule ON trail_tasks(stage_id,done,day)",
+  "CREATE TABLE trail_sessions(session_id TEXT PRIMARY KEY NOT NULL REFERENCES study_sessions(id), task_id TEXT REFERENCES trail_tasks(id),\n target INTEGER NOT NULL CHECK(target>0), countdown INTEGER NOT NULL DEFAULT 1 CHECK(countdown IN (0,1)))",
+  "CREATE TABLE trail_days(day TEXT PRIMARY KEY NOT NULL CHECK(date(day) IS NOT NULL AND date(day)=day),\n mood TEXT NOT NULL DEFAULT '', energy TEXT NOT NULL DEFAULT '', pace INTEGER NOT NULL DEFAULT 1 CHECK(pace BETWEEN 0 AND 2),\n rest INTEGER NOT NULL DEFAULT 0 CHECK(rest IN (0,1)), reflection TEXT NOT NULL DEFAULT '')",
+  "CREATE TABLE trail_curiosity(id TEXT PRIMARY KEY NOT NULL, day TEXT NOT NULL CHECK(date(day) IS NOT NULL AND date(day)=day),\n title TEXT NOT NULL CHECK(length(trim(title))>0), resolved INTEGER NOT NULL DEFAULT 0 CHECK(resolved IN (0,1)))",
+  "CREATE TABLE trail_seen(id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL CHECK(date(day) IS NOT NULL AND date(day)=day),\n template_id TEXT REFERENCES adventure_templates(id), clue_id TEXT REFERENCES trail_curiosity(id),\n CHECK((template_id IS NULL)<>(clue_id IS NULL)))",
+  "CREATE INDEX trail_seen_date ON trail_seen(day,id)",
+  "CREATE TABLE trail_preferences(name TEXT NOT NULL PRIMARY KEY, value TEXT NOT NULL)"
+]

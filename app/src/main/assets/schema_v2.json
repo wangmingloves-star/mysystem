@@ -1,0 +1,9 @@
+[
+  "CREATE INDEX sessions_plan_date ON study_sessions(plan_id,date)",
+  "CREATE INDEX adventures_date ON adventure_logs(date,status)",
+  "CREATE INDEX notes_date ON notes(entry_date)",
+  "CREATE TRIGGER freeze_original BEFORE UPDATE ON study_sessions\n      WHEN OLD.original_snapshot_json IS NOT NULL AND (NEW.original_snapshot_json IS NOT OLD.original_snapshot_json OR NEW.record_state!='saved')\n      BEGIN SELECT RAISE(ABORT,'首次原稿不可覆盖'); END",
+  "CREATE TRIGGER feedback_append_only BEFORE UPDATE OF session_id,source,content,position,created_at ON session_feedbacks\n      BEGIN SELECT RAISE(ABORT,'反馈只能追加'); END",
+  "CREATE TRIGGER media_host_INSERT BEFORE INSERT ON media_attachments\n        WHEN (NEW.host_type='note' AND NOT EXISTS(SELECT 1 FROM notes WHERE id=NEW.host_id))\n        OR (NEW.host_type='adventure_log' AND NOT EXISTS(SELECT 1 FROM adventure_logs WHERE id=NEW.host_id))\n        BEGIN SELECT RAISE(ABORT,'附件宿主不存在'); END",
+  "CREATE TRIGGER media_host_UPDATE BEFORE UPDATE ON media_attachments\n        WHEN (NEW.host_type='note' AND NOT EXISTS(SELECT 1 FROM notes WHERE id=NEW.host_id))\n        OR (NEW.host_type='adventure_log' AND NOT EXISTS(SELECT 1 FROM adventure_logs WHERE id=NEW.host_id))\n        BEGIN SELECT RAISE(ABORT,'附件宿主不存在'); END"
+]

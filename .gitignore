@@ -1,0 +1,34 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.kotlin/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local builds, delivery archives and device data
+/交付/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Machine-specific secrets and signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+keystore.properties
+secrets.properties
