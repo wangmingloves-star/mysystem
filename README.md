@@ -5,7 +5,7 @@
 <p align="center">
   <strong>一款能离线使用的 Android 成长手帐</strong><br>
   给学习计时，用照片和声音写手记，给自己安排一次小冒险。<br>
-  每次记录，都有机会点亮地图上的新地标，或给小屋添一件收藏。
+  随着记录慢慢积累，地图上会亮起地标，小屋里也会添上收藏。
 </p>
 
 <p align="center">
@@ -15,10 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/today.png" width="28.4%" alt="今天，松山晨雾主题下的今日冒险、两分钟专注和随手记">
-  &nbsp;
-  <img src="docs/screenshots/map.png" width="30%" alt="山野地图，沿着河流查看学习点亮的灯塔和冒险解锁的营地">
-  &nbsp;
+  <img src="docs/screenshots/today.png" width="28.4%" alt="今天，松山晨雾主题下的今日冒险、两分钟专注和随手记">&nbsp;
+  <img src="docs/screenshots/map.png" width="30%" alt="山野地图，沿着河流查看学习点亮的灯塔和冒险解锁的营地">&nbsp;
   <img src="docs/screenshots/cabin.png" width="30%" alt="星空主题下的小屋，书架、窗台、墙面和书桌上摆着收藏">
   <br>
   <sub>今天 · 山野地图 · 我的小屋<br>Android 模拟器截图，地图和小屋使用了 92 个记录日的示例数据。</sub>
@@ -57,10 +55,8 @@ b8548f3c92e692ecb26712f4a3cd69922ab531393681e2b38e7fc28f3c741432
 - **足迹**　翻日历找回某一天，用关键词搜文字或录音转写，再按日期、照片、学习、冒险等条件筛选。
 
 <p align="center">
-  <img src="docs/screenshots/adventure.png" width="30%" alt="今日冒险，同一个问题可以选择三种不同的体验方式">
-  &nbsp;
-  <img src="docs/screenshots/focus.png" width="30%" alt="深色大字下的阅读计划和先做两分钟按钮">
-  &nbsp;
+  <img src="docs/screenshots/adventure.png" width="30%" alt="今日冒险，同一个问题可以选择三种不同的体验方式">&nbsp;
+  <img src="docs/screenshots/focus.png" width="30%" alt="深色大字下的阅读计划和先做两分钟按钮">&nbsp;
   <img src="docs/screenshots/journal.png" width="30%" alt="同一条随手记保存三张照片，显示在当天的时间线中">
   <br>
   <sub>今日冒险 · 深色模式下的学习计划 · 多图手记</sub>
