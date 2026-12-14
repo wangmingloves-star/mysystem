@@ -3,15 +3,15 @@
 </h1>
 
 <p align="center">
-  <strong>一款能离线使用的 Android 成长手帐</strong><br>
-  给学习计时，用照片和声音写手记，给自己安排一次小冒险。<br>
-  随着记录慢慢积累，地图上会亮起地标，小屋里也会添上收藏。
+  <strong>离线可用的 Android 成长手帐</strong><br>
+  为学习计时，用照片和声音写手记。<br>
+  用日常冒险点亮地图，装点小屋。
 </p>
 
 <p align="center">
   <a href="https://github.com/wangmingloves-star/mysystem/releases/download/v0.4.1/mysystem-0.4.1.apk"><img src="docs/download.svg" width="244" height="48" alt="直接下载 Android 安装包 v0.4.1"></a><br>
-  Android 7.0 及以上 · 24.1 MiB · 无需注册<br>
-  <a href="#下载与安装">安装说明</a>　·　<a href="https://github.com/wangmingloves-star/mysystem/releases/latest">最新版本</a>　·　<a href="docs/guide.md">使用指南</a>
+  Android 7.0+ · 24.1 MiB · 无需注册<br>
+  <a href="#下载与安装">安装说明</a> · <a href="https://github.com/wangmingloves-star/mysystem/releases/latest">最新版本</a> · <a href="docs/guide.md">使用指南</a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
   <img src="docs/screenshots/map.png" width="30%" alt="山野地图，沿着河流查看学习点亮的灯塔和冒险解锁的营地">&nbsp;
   <img src="docs/screenshots/cabin.png" width="30%" alt="星空主题下的小屋，书架、窗台、墙面和书桌上摆着收藏">
   <br>
-  <sub>今天 · 山野地图 · 我的小屋<br>Android 模拟器截图，地图和小屋使用了 92 个记录日的示例数据。</sub>
+  <sub>今天 · 山野地图 · 我的小屋<br>模拟器截图 · 地图和小屋使用示例数据</sub>
 </p>
 
 ## 下载与安装
